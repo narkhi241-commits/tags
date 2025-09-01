@@ -1,0 +1,35 @@
+body{
+    background-color: aquamarine;
+    background-image: url("https://th.wallhaven.cc/small/7j/7jgyre.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+ol{
+    font-size: large;
+    color: rgb(252, 220, 40);
+}
+button{
+    background-color: antiquewhite;
+    
+}
+h3{
+    color: rgb(255, 235, 225);
+}
+b{
+    color: rgb(15, 160, 70);
+    text-transform: uppercase;
+    text-align: center;
+}
+
+h4{
+    color: aqua;
+    text-transform: uppercase;
+}
+p{
+    text-align: left;
+    color: aqua;
+
+}
+image{
+    align-items: center;
+}
